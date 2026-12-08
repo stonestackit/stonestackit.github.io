@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StoneStack · Assistenza IT e siti web</title>
+<meta name="description" content="Assistenza informatica, reti, siti web e automazioni per piccole attività. Preventivo gratuito.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><img src="favicon.svg" alt="" width="26" height="26"><span data-cfg="brandHtml">StoneStack</span></a>
+    <div class="navlinks">
+      <a href="#servizi">Servizi</a>
+      <a href="#come">Come lavoro</a>
+      <a href="#contatti" class="btn btn-primary">Contattami</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="term mono">$ ping la-tua-attività <b>→ online ✓</b></div>
+    <p class="slogan mono" data-cfg="slogan"></p>
+    <h1>Il tecnico e sviluppatore <em>di fiducia</em> per la tua attività.</h1>
+    <p class="lead">Sistemo reti, PC e backup, creo siti web e automatizzo il lavoro ripetitivo, così ti occupi solo dei tuoi clienti. Opero a <span data-cfg="citta">la tua città</span> e anche da remoto.</p>
+    <div class="cta">
+      <a href="#contatti" class="btn btn-primary">Preventivo gratuito</a>
+      <a href="#servizi" class="btn btn-ghost">Cosa posso fare</a>
+    </div>
+    <div class="trust">
+      <div>Risposta entro <span data-cfg="tempoRisposta">24 ore</span></div>
+      <div>Prezzi chiari, niente sorprese</div>
+      <div>Ti spiego tutto senza tecnicismi</div>
+    </div>
+  </div>
+</header>
+
+<section id="servizi">
+  <div class="wrap">
+    <div class="kicker mono">// servizi</div>
+    <h2>Tre modi in cui posso aiutarti</h2>
+    <p class="sub">Puoi partire da un singolo intervento o affidarmi tutta la parte tecnica con un piccolo canone mensile.</p>
+    <div class="grid3">
+      <div class="card">
+        <div class="ico">⚙</div>
+        <h3>Setup e assistenza IT</h3>
+        <span class="tag mono">intervento singolo</span>
+        <ul>
+          <li>Wi-Fi e rete che funzionano davvero</li>
+          <li>PC lenti, stampanti, configurazioni</li>
+          <li>Backup automatici e NAS</li>
+          <li>Email aziendali e sicurezza di base</li>
+        </ul>
+      </div>
+      <div class="card featured">
+        <div class="ico">⌘</div>
+        <h3>Siti web e automazioni</h3>
+        <span class="tag mono">a progetto</span>
+        <ul>
+          <li>Sito vetrina veloce e curato</li>
+          <li>Scheda Google per farti trovare</li>
+          <li>Prenotazioni e moduli online</li>
+          <li>Automazioni per Excel, email e bot</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico">↻</div>
+        <h3>Manutenzione mensile</h3>
+        <span class="tag mono">canone fisso</span>
+        <ul>
+          <li>Aggiornamenti e controlli periodici</li>
+          <li>Backup verificati ogni mese</li>
+          <li>Assistenza prioritaria</li>
+          <li>Piccole modifiche al sito incluse</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="come" class="alt">
+  <div class="wrap">
+    <div class="kicker mono">// come lavoro</div>
+    <h2>Semplice, dall'inizio alla fine</h2>
+    <p class="sub">Nessun impegno finché non approvi il preventivo.</p>
+    <div class="steps">
+      <div class="step"><h3>Mi scrivi</h3><p>Compili il modulo qui sotto o mi contatti su WhatsApp. Bastano due righe.</p></div>
+      <div class="step"><h3>Ti propongo una soluzione</h3><p>Analizzo il problema e ti mando un preventivo chiaro, con tempi e costi.</p></div>
+      <div class="step"><h3>Risolvo e ti seguo</h3><p>Faccio il lavoro, ti spiego cosa ho fatto e resto disponibile anche dopo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div class="side">
+      <div class="kicker mono">// contatti</div>
+      <h2>Raccontami di cosa hai bisogno</h2>
+      <p>Compila il modulo: la richiesta mi arriva subito via email e ti rispondo entro <span data-cfg="tempoRisposta">24 ore</span>. Se preferisci, scrivimi direttamente.</p>
+      <div class="chan">
+        <a id="link-wa" href="#" target="_blank" rel="noopener"><span>💬</span><div>WhatsApp<small data-cfg="whatsappLabel"></small></div></a>
+        <a id="link-ig" href="#" target="_blank" rel="noopener"><span>📷</span><div>Instagram<small data-cfg="instagramLabel"></small></div></a>
+        <a id="link-mail" href="#"><span>✉</span><div>Email<small data-cfg="emailLavoro"></small></div></a>
+      </div>
+    </div>
+
+    <form id="form" novalidate>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <div class="field"><label for="nome">Nome e cognome *</label><input id="nome" name="nome" required autocomplete="name"></div>
+        <div class="field"><label for="attivita">Attività / azienda</label><input id="attivita" name="attivita" placeholder="es. Bar Centrale" autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="telefono">Telefono</label><input id="telefono" name="telefono" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="field">
+        <label>Di cosa hai bisogno?</label>
+        <div class="chips">
+          <input type="checkbox" id="c1" name="servizi" value="Assistenza IT / rete"><label for="c1">Assistenza IT / rete</label>
+          <input type="checkbox" id="c2" name="servizi" value="Sito web"><label for="c2">Sito web</label>
+          <input type="checkbox" id="c3" name="servizi" value="Automazione"><label for="c3">Automazione</label>
+          <input type="checkbox" id="c4" name="servizi" value="Manutenzione mensile"><label for="c4">Manutenzione mensile</label>
+          <input type="checkbox" id="c5" name="servizi" value="Altro"><label for="c5">Altro</label>
+        </div>
+      </div>
+      <div class="field"><label for="messaggio">Descrivi la tua richiesta *</label><textarea id="messaggio" name="messaggio" required placeholder="Es. il Wi-Fi del locale cade di continuo, vorrei anche un sito semplice con orari e menù…"></textarea></div>
+      <label class="consent"><input type="checkbox" id="privacy" required> <span>Acconsento al trattamento dei miei dati per essere ricontattato, come descritto nell'informativa. *</span></label>
+      <details>
+        <summary>Informativa privacy</summary>
+        <p>I dati inviati con questo modulo (nome, contatti, messaggio) sono usati solo per rispondere alla tua richiesta e preparare un eventuale preventivo. Non vengono ceduti a terzi né usati per pubblicità. Il modulo viene inoltrato via email tramite il servizio Web3Forms. Titolare del trattamento: <span data-cfg="nome"></span>, <span data-cfg="emailLavoro"></span>. Puoi chiedere in qualsiasi momento di consultare o cancellare i tuoi dati scrivendo a questo indirizzo.</p>
+      </details>
+      <button class="btn btn-primary" type="submit" id="invia">Invia richiesta</button>
+      <div id="esito" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="anno"></span> <span data-cfg="nome"></span> · <span data-cfg="citta"></span></div>
+    <div class="mono">solido come la pietra ✓</div>
+  </div>
+</footer>
+
+<!-- I tuoi dati sono in config.js: modifica solo quel file -->
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

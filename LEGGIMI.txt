@@ -1,0 +1,34 @@
+SITO STONESTACK — ISTRUZIONI
+============================
+
+FILE DELLA CARTELLA
+  config.js     -> I TUOI DATI: email, WhatsApp, Instagram, città, chiave del modulo.
+                   È l'unico file da modificare per l'uso normale.
+  index.html    -> struttura e testi della pagina (servizi, "come lavoro", ecc.)
+  style.css     -> colori, font, layout
+  script.js     -> logica: legge config.js e invia il modulo
+  favicon.svg   -> icona del sito (le tre pietre impilate)
+
+1) VEDERE IL SITO SUL PC
+   Doppio clic su index.html: si apre nel browser.
+
+2) INSERIRE I TUOI DATI
+   Apri config.js con VS Code (o Blocco note), cambia i valori tra virgolette, salva
+   e ricarica la pagina nel browser (F5).
+
+3) ATTIVARE IL MODULO EMAIL (gratis)
+   - Vai su https://web3forms.com
+   - Inserisci la tua email di lavoro: ti arriva una "Access Key".
+   - Incollala in config.js al posto di INSERISCI_QUI_LA_TUA_ACCESS_KEY.
+   - Fai una prova di invio quando il sito è online.
+
+4) METTERE IL SITO ONLINE (gratis)
+   Opzione rapida: https://app.netlify.com/drop -> trascina questa cartella.
+   Ottieni subito un indirizzo tipo stonestack.netlify.app.
+   Per aggiornarlo, ritrascina la cartella (o collega un repository GitHub:
+   ogni push aggiorna il sito da solo).
+   Dominio personalizzato (es. stonestack.it): circa 10 euro all'anno.
+
+5) MODIFICARE I TESTI
+   I testi delle sezioni sono in index.html, scritti in chiaro: cercali e cambiali.
+   Non cancellare gli attributi data-cfg="..." : servono a inserire i dati di config.js.
